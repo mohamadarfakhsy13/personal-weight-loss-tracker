@@ -1,10 +1,5 @@
 /**
  * App Entry Point
- * 
- * Senior Pattern: Clean App Architecture
- * - Error boundaries for crash protection
- * - Theme provider for consistent styling
- * - Centralized state management
  */
 
 import React from 'react';

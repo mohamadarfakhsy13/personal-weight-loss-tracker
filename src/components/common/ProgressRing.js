@@ -1,11 +1,6 @@
 /**
  * ProgressRing Component
  * Circular progress indicator
- * 
- * Senior Pattern: Animated UI Component
- * - Smooth animations
- * - Configurable appearance
- * - Performant rendering with React.memo
  */
 
 import React, { memo, useMemo } from 'react';

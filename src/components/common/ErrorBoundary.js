@@ -1,11 +1,6 @@
 /**
  * Error Boundary Component
  * Catches JavaScript errors in child components
- * 
- * Senior Pattern: Error Boundary
- * - Prevents app crashes from propagating
- * - Provides graceful error UI
- * - Enables error reporting
  */
 
 import React, { Component } from 'react';
@@ -47,18 +42,30 @@ class ErrorBoundary extends Component {
   componentDidCatch(error, errorInfo) {
     this.setState({ errorInfo });
     
-    // Log to console in development
+    // Log to console in development (with safe logging)
     if (Config.enableLogging) {
-      console.error('ErrorBoundary caught an error:', error);
-      console.error('Component stack:', errorInfo?.componentStack);
+      try {
+        if (console && typeof console.error === 'function') {
+          console.error('ErrorBoundary caught an error:', error);
+          if (errorInfo && errorInfo.componentStack) {
+            console.error('Component stack:', errorInfo.componentStack);
+          }
+        }
+      } catch (e) {
+        // Silently fail if console is not available
+      }
     }
 
     // TODO: Send to error reporting service (Sentry, etc.)
     // ErrorReportingService.captureException(error, { extra: errorInfo });
 
     // Call optional onError callback
-    if (this.props.onError) {
-      this.props.onError(error, errorInfo);
+    if (typeof this.props.onError === 'function') {
+      try {
+        this.props.onError(error, errorInfo);
+      } catch (e) {
+        // Silently fail if callback throws
+      }
     }
   }
 
@@ -103,7 +110,7 @@ class ErrorBoundary extends Component {
               <ScrollView style={styles.detailsContainer}>
                 <Text style={styles.errorName}>{error.name}</Text>
                 <Text style={styles.errorMessage}>{error.message}</Text>
-                {errorInfo?.componentStack && (
+                {errorInfo && errorInfo.componentStack && (
                   <Text style={styles.stack}>
                     {errorInfo.componentStack}
                   </Text>

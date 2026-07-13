@@ -1,11 +1,6 @@
 /**
  * App Context
  * Global state management with persistence
- * 
- * Senior Pattern: Context with Optimized Updates
- * - Uses StorageService for persistence
- * - Memoized callbacks to prevent unnecessary re-renders
- * - Centralized state management
  */
 
 import React, { createContext, useContext, useState, useEffect, useCallback, useMemo } from 'react';
@@ -13,7 +8,7 @@ import { STORAGE_KEYS, DEFAULT_PLAN } from '../constants';
 import { StorageService } from '../services';
 import { generateId, getToday } from '../utils';
 
-const AppContext = createContext(undefined);
+const AppContext = createContext(null);
 
 /**
  * App Provider Component
@@ -216,10 +211,17 @@ export const AppProvider = ({ children }) => {
  * Must be used within AppProvider
  * @returns {Object} App context value
  */
-export const useApp = () => {
+export function useApp() {
+  if (typeof useContext !== 'function') {
+    console.error('[useApp] useContext is not a function', typeof useContext);
+    throw new Error('useContext is not available');
+  }
+  
   const context = useContext(AppContext);
-  if (!context) {
+  
+  if (context === null || context === undefined) {
     throw new Error('useApp must be used within an AppProvider');
   }
+  
   return context;
-};
+}

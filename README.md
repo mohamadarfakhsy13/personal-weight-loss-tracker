@@ -2,9 +2,9 @@
 
 A cross-platform mobile app for personal weight loss coaching built with React Native and Expo. Track your calories, exercise, habits, and weight progress all in one place!
 
-## 🏗️ Architecture Highlights (Senior Level)
+## 🏗️ Architecture Highlights
 
-This project demonstrates senior-level React Native engineering practices:
+This project demonstrates React Native engineering practices:
 
 ### Design Patterns
 - **Service Layer**: `StorageService`, `CalorieService`, `ValidationService` for business logic separation

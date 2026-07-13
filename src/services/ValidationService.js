@@ -1,11 +1,6 @@
 /**
  * Validation Service
  * Centralized validation logic with consistent error messaging
- * 
- * Senior Pattern: Validation Layer
- * - Reusable validation rules
- * - Consistent error messages
- * - Easy to test and maintain
  */
 
 import { Config } from '../config';

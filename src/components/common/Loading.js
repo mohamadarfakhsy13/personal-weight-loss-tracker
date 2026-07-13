@@ -1,11 +1,6 @@
 /**
  * Loading Component
  * Consistent loading states across the app
- * 
- * Senior Pattern: Reusable UI Component
- * - Consistent loading experience
- * - Multiple size/style variants
- * - Accessibility support
  */
 
 import React from 'react';

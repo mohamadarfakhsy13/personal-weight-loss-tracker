@@ -1,11 +1,6 @@
 /**
  * useProfile Hook
  * Manages user profile with validation and derived calculations
- * 
- * Senior Pattern: Custom Hook for User Data
- * - Encapsulates profile-related operations
- * - Integrates with calorie calculations
- * - Provides form handling helpers
  */
 
 import { useMemo, useCallback } from 'react';

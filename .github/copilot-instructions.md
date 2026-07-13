@@ -11,7 +11,7 @@ A cross-platform mobile app (iOS/Android) for personal weight loss coaching buil
 - **Styling**: StyleSheet + Theme System
 - **Code Quality**: ESLint + Prettier
 
-## Senior-Level Architecture
+## Architecture
 
 ### Services Layer
 - `StorageService` - Cached storage with debounced writes
@@ -66,7 +66,7 @@ src/
 
 - [x] Ensure Documentation is Complete
 
-- [x] Senior-Level Refactoring
+- [x] Refactoring
   - [x] Config system
   - [x] StorageService with caching
   - [x] CalorieService for calculations

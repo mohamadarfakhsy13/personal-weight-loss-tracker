@@ -1,11 +1,6 @@
 /**
  * Theme System
  * Comprehensive theming with dark/light mode support
- * 
- * Senior Pattern: Design System Foundation
- * - Consistent spacing, typography, colors
- * - Easy theme switching
- * - Accessibility considerations
  */
 
 /**

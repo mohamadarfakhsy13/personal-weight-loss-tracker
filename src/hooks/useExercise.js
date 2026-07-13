@@ -1,11 +1,6 @@
 /**
  * useExercise Hook
  * Manages exercise entries with calorie burn calculations
- * 
- * Senior Pattern: Custom Hook with Domain Logic
- * - Encapsulates exercise-related operations
- * - Integrates calorie burn calculations
- * - Provides computed statistics
  */
 
 import { useMemo, useCallback } from 'react';

@@ -22,10 +22,10 @@ const TabIcon = ({ icon, focused }) => (
   <Text style={[styles.tabIcon, focused && styles.tabIconFocused]}>{icon}</Text>
 );
 
-const TabNavigator = ({ navigation }) => {
+const TabNavigator = () => {
   return (
     <Tab.Navigator
-      screenOptions={{
+      screenOptions={({ navigation }) => ({
         headerShown: true,
         headerRight: () => (
           <TouchableOpacity 
@@ -45,7 +45,7 @@ const TabNavigator = ({ navigation }) => {
         tabBarLabelStyle: {
           fontSize: 12,
         },
-      }}
+      })}
     >
       <Tab.Screen
         name="Dashboard"

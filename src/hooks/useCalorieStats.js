@@ -1,11 +1,6 @@
 /**
  * useCalorieStats Hook
  * Computes calorie statistics with memoization for performance
- * 
- * Senior Pattern: Custom Hook with Memoization
- * - Encapsulates complex calculation logic
- * - Prevents unnecessary recalculations
- * - Clean separation of concerns
  */
 
 import { useMemo } from 'react';

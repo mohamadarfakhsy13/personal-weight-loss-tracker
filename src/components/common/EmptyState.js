@@ -1,11 +1,6 @@
 /**
  * EmptyState Component
  * Consistent empty state displays
- * 
- * Senior Pattern: Reusable UI Component
- * - Clear communication of empty states
- * - Optional action button
- * - Customizable appearance
  */
 
 import React from 'react';

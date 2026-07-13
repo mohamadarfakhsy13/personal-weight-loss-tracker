@@ -1,9 +1,5 @@
 /**
  * Common Components Index
- * 
- * Senior Pattern: Barrel Export
- * - Clean, organized imports
- * - Single source of truth for component exports
  */
 
 export { default as ErrorBoundary } from './ErrorBoundary';

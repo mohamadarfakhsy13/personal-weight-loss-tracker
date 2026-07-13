@@ -1,11 +1,6 @@
 /**
  * Theme Context
  * Provides theme switching capability throughout the app
- * 
- * Senior Pattern: Theme Context Provider
- * - Persists theme preference
- * - Responds to system theme changes
- * - Provides theme-aware hooks
  */
 
 import React, { createContext, useContext, useState, useEffect, useMemo, useCallback } from 'react';
@@ -13,7 +8,7 @@ import { useColorScheme } from 'react-native';
 import { darkTheme, lightTheme, getTheme } from './index';
 import { StorageService } from '../services';
 
-const ThemeContext = createContext(undefined);
+const ThemeContext = createContext(null);
 
 const THEME_STORAGE_KEY = 'theme_preference';
 
@@ -98,13 +93,20 @@ export const ThemeProvider = ({ children }) => {
  * Hook to access theme context
  * @returns {Object} Theme context value
  */
-export const useTheme = () => {
+export function useTheme() {
+  if (typeof useContext !== 'function') {
+    console.error('[useTheme] useContext is not a function', typeof useContext);
+    throw new Error('useContext is not available');
+  }
+  
   const context = useContext(ThemeContext);
-  if (!context) {
+  
+  if (context === null || context === undefined) {
     throw new Error('useTheme must be used within a ThemeProvider');
   }
+  
   return context;
-};
+}
 
 /**
  * Hook to get just the colors

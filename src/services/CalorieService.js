@@ -1,11 +1,6 @@
 /**
  * Calorie Service
  * Business logic for calorie and nutrition calculations
- * 
- * Senior Pattern: Domain Service
- * - Encapsulates complex business logic
- * - Pure functions for testability
- * - Single Responsibility Principle
  */
 
 import { Config } from '../config';

@@ -1,11 +1,6 @@
 /**
  * useHabits Hook
  * Manages daily habit tracking with streak calculations
- * 
- * Senior Pattern: Custom Hook with Streak Logic
- * - Encapsulates habit-related operations
- * - Calculates streaks and progress
- * - Provides motivation insights
  */
 
 import { useMemo, useCallback } from 'react';

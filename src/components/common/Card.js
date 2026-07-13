@@ -1,11 +1,6 @@
 /**
  * Card Component
  * Consistent card styling across the app
- * 
- * Senior Pattern: Composable UI Component
- * - Consistent elevation and shadows
- * - Flexible header/footer sections
- * - Pressable variant for interactivity
  */
 
 import React from 'react';

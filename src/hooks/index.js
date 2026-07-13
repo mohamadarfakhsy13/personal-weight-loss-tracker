@@ -1,9 +1,5 @@
 /**
  * Custom Hooks Index
- * 
- * Senior Pattern: Barrel Export
- * - Clean, organized imports
- * - Single source of truth for hook exports
  */
 
 export { useCalorieStats } from './useCalorieStats';

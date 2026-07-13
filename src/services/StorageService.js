@@ -1,11 +1,6 @@
 /**
  * Storage Service
  * Abstract storage layer with error handling, logging, and retry logic
- * 
- * Senior Pattern: Service Layer Abstraction
- * - Separates storage concerns from business logic
- * - Enables easy swapping of storage backends (AsyncStorage -> SQLite -> Cloud)
- * - Provides consistent error handling and logging
  */
 
 import AsyncStorage from '@react-native-async-storage/async-storage';

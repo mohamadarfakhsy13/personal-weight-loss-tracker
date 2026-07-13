@@ -1,11 +1,6 @@
 /**
  * useFoodLog Hook
  * Manages food entries with CRUD operations and validation
- * 
- * Senior Pattern: Custom Hook for Data Management
- * - Encapsulates all food-related state operations
- * - Provides validation before mutations
- * - Memoized computed values
  */
 
 import { useMemo, useCallback } from 'react';
